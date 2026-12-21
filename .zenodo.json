@@ -1,0 +1,18 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20050: Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20050: Global Health Law (Gostin & Taylor, Public Health Ethics 2008)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "global-health-law",
+    "public-health-ethics",
+    "hlth-20050"
+  ]
+}
