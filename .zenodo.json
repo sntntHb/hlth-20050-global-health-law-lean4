@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20050: Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20050: Global Health Law (Gostin & Taylor, Public Health Ethics 2008)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20050: Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20050</strong> (Lawrence O. Gostin and Allyn L. Taylor, <em>Global Health Law: A Definition and Grand Challenges</em>, <em>Public Health Ethics</em>, Vol. 1, Issue 1, pp. 53–63, 2008, DOI: 10.1093/phe/phn005), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>binding_treaty_compliance_threshold</code> (binding treaty compliance threshold) establishes <code>(0 &lt; q1 · P − C ↔ C &lt; q1 · P) ∧ q2 · P − q1 · P = (q2 − q1) · P ∧ q1 · P &lt; q2 · P</code>; (2) <code>health_worker_migration_source_loss</code> (health worker migration source loss) establishes <code>N / (S0 − m) − N / S0 = (N · m) / ((S0 − m) · S0) ∧ N / S0 &lt; N / (S0 − m)</code>; (3) <code>essential_medicine_compulsory_licensing_access</code> (essential medicine compulsory licensing access) establishes <code>B / pG − B / pM = (B · (pM − pG)) / (pG · pM) ∧ B / pM &lt; B / pG</code>; (4) <code>international_health_equity_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · c0 i) &lt; finSum (fun i =&gt; N i · c1 i)</code>). A concrete exact-rational witness <code>global_health_law_witness</code> over <code>RatQ</code> verifies <code>B = 1000, pG = 10, pM = 100</code> satisfying <code>B / pG − B / pM = 90 ∧ 0 &lt; 3/4·200 − 100</code>.</p><p>All proofs are machine-checked in <code>GlobalHealthLawResolution.lean</code> (1,184 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20050-global-health-law-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -14,5 +14,12 @@
     "global-health-law",
     "public-health-ethics",
     "hlth-20050"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1093/phe/phn005",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }

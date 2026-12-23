@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20050: Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access"
+title: "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20050: Global Health Law, Binding Treaty Compliance, Health-Worker Migration, and TRIPS Medicine Access"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20050-global-health-law-lean4"
 license: MIT
 version: "1.0.0"
